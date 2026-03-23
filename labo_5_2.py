@@ -9,3 +9,21 @@ for i in range(n):
         number = int(input("Введіть значення елемента: "))
         row.append(number)
     matrix.append(row)
+
+print()
+print("Original Matrix:")
+for i in range(n):
+    for j in range(n):
+        print(matrix[i][j], end="\t")
+    print()
+
+#перевіка діагоналей
+for i in range(n):
+    for j in range(n):
+        if i == j:
+            matrix[i][j] **= 2 #основна
+        if i + j == n - 1:
+            matrix[i][j] = 0 #побічна
+
+
+
