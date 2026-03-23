@@ -25,5 +25,10 @@ for i in range(n):
         if i + j == n - 1:
             matrix[i][j] = 0 #побічна
 
-
+# Виведення результату
+print("\nModified Matrix:")
+for i in range(n):
+    for j in range(n):
+        print(matrix[i][j], end="\t")
+    print()
 
